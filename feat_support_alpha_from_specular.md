@@ -335,6 +335,18 @@ PR matches hardware
 #### PR vs HW
 [[/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Stencil/Stencil_REPLACE_ST-diff.png|/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Stencil/Stencil_REPLACE_ST-diff.png]]
 
+### Stencil_REPLACE_ST_DT
+#### PR
+![https://raw.githubusercontent.com/abaire/xemu-dev_pgraph_test_results/refs/heads/feat_support_alpha_from_specular/results/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Stencil/Stencil_REPLACE_ST_DT.png](https://raw.githubusercontent.com/abaire/xemu-dev_pgraph_test_results/refs/heads/feat_support_alpha_from_specular/results/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Stencil/Stencil_REPLACE_ST_DT.png)
+#### xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10
+![https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Stencil/Stencil_REPLACE_ST_DT.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Stencil/Stencil_REPLACE_ST_DT.png)
+### PR vs xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10
+[[/feat_support_alpha_from_specular/compare_xemu/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9__Darwin_arm64__gl_Apple_Apple_M3_Max__gslv_4.10/Stencil/Stencil_REPLACE_ST_DT-diff.png|/feat_support_alpha_from_specular/compare_xemu/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9__Darwin_arm64__gl_Apple_Apple_M3_Max__gslv_4.10/Stencil/Stencil_REPLACE_ST_DT-diff.png]]
+#### HW
+![https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil/Stencil_REPLACE_ST_DT.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Stencil/Stencil_REPLACE_ST_DT.png)
+#### PR vs HW
+[[/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Stencil/Stencil_REPLACE_ST_DT-diff.png|/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Stencil/Stencil_REPLACE_ST_DT-diff.png]]
+
 ## Surface_pitch
 ### Swizzle
 #### PR
@@ -360,4 +372,17 @@ PR matches hardware
 ![https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/txt_A8R8G8B8_ADD.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Texture_signed_component_tests/txt_A8R8G8B8_ADD.png)
 #### PR vs HW
 [[/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Texture_signed_component_tests/txt_A8R8G8B8_ADD-diff.png|/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Texture_signed_component_tests/txt_A8R8G8B8_ADD-diff.png]]
+
+## Vertex_shader_rounding_tests
+### RenderTarget
+#### PR
+![https://raw.githubusercontent.com/abaire/xemu-dev_pgraph_test_results/refs/heads/feat_support_alpha_from_specular/results/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Vertex_shader_rounding_tests/RenderTarget.png](https://raw.githubusercontent.com/abaire/xemu-dev_pgraph_test_results/refs/heads/feat_support_alpha_from_specular/results/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Vertex_shader_rounding_tests/RenderTarget.png)
+#### xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10
+![https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Vertex_shader_rounding_tests/RenderTarget.png](https://raw.githubusercontent.com/abaire/xemu-nxdk_pgraph_tests_results/main/results/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Vertex_shader_rounding_tests/RenderTarget.png)
+### PR vs xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10
+[[/feat_support_alpha_from_specular/compare_xemu/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9__Darwin_arm64__gl_Apple_Apple_M3_Max__gslv_4.10/Vertex_shader_rounding_tests/RenderTarget-diff.png|/feat_support_alpha_from_specular/compare_xemu/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/xemu-0.8.34-master-a143f66ce48ef37ccb15bbdd4daed3c6df2eaee9__Darwin_arm64__gl_Apple_Apple_M3_Max__gslv_4.10/Vertex_shader_rounding_tests/RenderTarget-diff.png]]
+#### HW
+![https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/RenderTarget.png](https://raw.githubusercontent.com/abaire/nxdk_pgraph_tests_golden_results/main/results/Vertex_shader_rounding_tests/RenderTarget.png)
+#### PR vs HW
+[[/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Vertex_shader_rounding_tests/RenderTarget-diff.png|/feat_support_alpha_from_specular/compare_hw/xemu-0.8.34-8-g5c0d7a3436-feat_support_alpha_from_specular-5c0d7a3436bc5715176db47b089e5c55332d6e98/Darwin_arm64/gl_Apple_Apple_M3_Max/gslv_4.10/Xbox__Xbox__DirectX__nv2a/Vertex_shader_rounding_tests/RenderTarget-diff.png]]
 
